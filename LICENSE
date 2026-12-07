@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Cityz-N
+Copyright (c) 2026 Cityz_N
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+src/FlightPlanning/FlightPlanning.html is Asobo Studio's Microsoft Flight
+Simulator world map template with two added script lines. It is included only
+so the mod can load in the sim, and it is not covered by this license.

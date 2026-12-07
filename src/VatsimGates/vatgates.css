@@ -1,0 +1,34 @@
+/* Button: position/size/colour are set by vatgates.js from the SimBrief button (fallback values here). */
+#vg-btn {
+    position: fixed; z-index: 50; display: flex; flex-direction: row; align-items: center;
+    background-color: rgb(20, 130, 250); color: #fff; cursor: pointer; pointer-events: auto;
+    font-family: "Roboto-Bold"; letter-spacing: 0.05em; right: 4vh; bottom: 22vh; width: 34vh; height: 4vh;
+}
+#vg-btn .vg-icon { margin-left: 0.9em; margin-right: 0.8em; flex-shrink: 0; }
+#vg-btn .vg-btxt { white-space: nowrap; overflow: hidden; }
+#vg-btn.vg-active { box-shadow: inset 0 -0.3vh 0 #ffffff; }
+
+/* Panel: a third smaller than 0.2.x (62x42vh); right/bottom set from the button, opens up-left */
+#vg-panel {
+    position: fixed; z-index: 50; display: none; width: 41vh; right: 4vh; bottom: 27vh;
+    font-family: "Roboto-Regular"; font-size: 1.3vh; color: #fff; pointer-events: auto;
+    background-color: rgba(20, 24, 30, 0.9); border: 0.1vh solid rgba(255, 255, 255, 0.25);
+}
+#vg-panel.vg-open { display: block; }
+#vg-panel .vg-radar { position: relative; width: 41vh; height: 28vh; overflow: hidden; }
+#vg-panel .vg-canvas { position: absolute; left: 0; top: 0; }
+#vg-panel .vg-ctrl { position: absolute; right: 0.6vh; top: 0.6vh; display: flex; flex-direction: column; }
+#vg-panel .vg-cbtn {
+    width: 3.6vh; height: 2.2vh; line-height: 2.2vh; margin-bottom: 0.4vh; text-align: center; font-size: 1.1vh;
+    background-color: rgba(10, 14, 20, 0.85); border: 0.1vh solid rgba(255, 255, 255, 0.35); cursor: pointer;
+}
+#vg-panel .vg-status { position: absolute; left: 0.6vh; bottom: 1.5vh; font-size: 1.05vh; color: #aab; }
+
+/* ICAO box, shown by the APT button, next to the controls */
+#vg-panel .vg-apt { position: absolute; right: 5vh; top: 6.6vh; display: none; }
+#vg-panel .vg-apt.vg-show { display: block; }
+#vg-panel .vg-apt input {
+    width: 8vh; height: 2.4vh; padding: 0 0.6vh; font-family: "Roboto-Bold"; font-size: 1.4vh; color: #fff;
+    background-color: rgba(10, 14, 20, 0.95); border: 0.15vh solid rgb(20, 130, 250);
+}
+#vg-panel .vg-apt.vg-bad input { border-color: #ff5a5a; }
